@@ -1,0 +1,99 @@
+{
+  "name": "simplediff",
+  "displayName": "SimpleDiff",
+  "description": "Compare file differences between any two Git commits. Select commits from different branches and view side-by-side diffs with an intuitive interface.",
+  "version": "1.0.0",
+  "publisher": "akshpv",
+  "engines": {
+    "vscode": "^1.105.0"
+  },
+  "categories": [
+    "SCM Providers",
+    "Other"
+  ],
+  "keywords": [
+    "git",
+    "diff",
+    "compare",
+    "commit",
+    "branch",
+    "version control",
+    "scm"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/simplediff"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/simplediff/issues"
+  },
+  "homepage": "https://github.com/your-username/simplediff#readme",
+  "license": "MIT",
+  "activationEvents": [
+    "onView:simplediff-view"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "simplediff.selectCurrentBranch",
+        "title": "Select Current Branch"
+      },
+      {
+        "command": "simplediff.selectCurrentCommit",
+        "title": "Select Current Commit from Branch"
+      },
+      {
+        "command": "simplediff.selectBaseBranch",
+        "title": "Select Base Branch"
+      },
+      {
+        "command": "simplediff.selectBaseCommit",
+        "title": "Select Base Commit from Branch"
+      },
+      {
+        "command": "simplediff.clearSelections",
+        "title": "Clear Commit Selections"
+      }
+    ],
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "simplediff-sidebar",
+          "title": "SimpleDiff",
+          "icon": "$(git-compare)"
+        }
+      ]
+    },
+    "views": {
+      "simplediff-sidebar": [
+        {
+          "id": "simplediff-view",
+          "name": "Commit Diff"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run compile && npm run lint",
+    "lint": "eslint src",
+    "test": "vscode-test"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.105.0",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "22.x",
+    "@typescript-eslint/eslint-plugin": "^8.45.0",
+    "@typescript-eslint/parser": "^8.45.0",
+    "eslint": "^9.36.0",
+    "typescript": "^5.9.3",
+    "@vscode/test-cli": "^0.0.11",
+    "@vscode/test-electron": "^2.5.2"
+  },
+  "extensionDependencies": [
+    "vscode.git"
+  ]
+}
