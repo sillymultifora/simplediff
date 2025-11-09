@@ -32,7 +32,7 @@ This extension does not add any VS Code settings.
 
 ## Known Issues
 
-None at this time. Please report any issues on [GitHub](https://github.com/your-username/simplediff/issues).
+None at this time. Please report any issues on [GitHub](https://github.com/sillymultifora/simplediff).
 
 ## Release Notes
 

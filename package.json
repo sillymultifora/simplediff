@@ -22,12 +22,12 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/your-username/simplediff"
+    "url": "https://github.com/sillymultifora/simplediff"
   },
   "bugs": {
-    "url": "https://github.com/your-username/simplediff/issues"
+    "url": "https://github.com/sillymultifora/simplediffissues"
   },
-  "homepage": "https://github.com/your-username/simplediff#readme",
+  "homepage": "https://github.com/sillymultifora/simplediff#readme",
   "license": "MIT",
   "activationEvents": [
     "onView:simplediff-view"
